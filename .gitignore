@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.venv/
+data/
+__pycache__/
+*.db
+.env
+package-lock.json
